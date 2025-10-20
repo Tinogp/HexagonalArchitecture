@@ -1,0 +1,1 @@
+package MiHexagonal.core.domain;

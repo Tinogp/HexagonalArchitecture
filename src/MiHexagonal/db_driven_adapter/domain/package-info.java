@@ -1,0 +1,1 @@
+package MiHexagonal.db_driven_adapter.domain;
